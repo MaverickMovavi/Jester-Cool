@@ -1,0 +1,14 @@
+body {
+    background-color: aqua;
+    text-align: center;
+}
+.first_img {
+    width: 300px;
+    background-color: brown;
+    padding: 4%;
+    border: 10px dashed purple;
+}
+p {
+    font-size: 64px;
+    font-weight: 1000;
+}
